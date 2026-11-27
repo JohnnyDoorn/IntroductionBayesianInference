@@ -1,7 +1,5 @@
 # Preface {.unnumbered}
 
-**This book is still a work in progress**
-
 *If you encounter any errors/issues, you can reach me [here.](mailto:j.b.vandoorn@uva.nl)*
 
 This booklet offers an introduction to Bayesian inference. We look at how different models make different claims about a parameter, how they learn from observed data, and how we can compare these models to each other. We illustrate these ideas through an informal beer-tasting experiment conducted at the University of Amsterdam.^[In fact, this text is an elaborated version of an article we published on the experiment, see [van @vanDoorn2020class](https://journals.sagepub.com/doi/full/10.1177/1475725719848574)]
